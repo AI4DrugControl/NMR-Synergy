@@ -1,0 +1,24 @@
+{
+  "measured": {
+    "queries": 294,
+    "size": 525,
+    "k": 5,
+    "library": {
+      "targets": 281,
+      "others": 428,
+      "max_targets": 9,
+      "max_others": 16
+    }
+  },
+  "crosspub": {
+    "queries": 2991,
+    "size": 12798,
+    "k": 5,
+    "library": {
+      "targets": 2991,
+      "others": 14292,
+      "max_targets": 12,
+      "max_others": 54
+    }
+  }
+}

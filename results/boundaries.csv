@@ -1,0 +1,5 @@
+dataset,side,m,forced,cover,pair_bound,minimum,checked_counts
+measured,entry,124,179,4,183,183,28
+measured,exit,249,787,104,891,909,33
+crosspub,entry,95,0,0,0,97,96
+crosspub,exit,792,3224,560,3784,20013,2200
